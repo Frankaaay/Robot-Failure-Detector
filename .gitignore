@@ -1,0 +1,6 @@
+.env
+local_config.py
+artifacts/
+data/
+__pycache__/
+*.pyc
